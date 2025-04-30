@@ -1,7 +1,8 @@
-Configuraremos en la aplicacion tres perfiles de entorno:
+Configuraremos en la aplicacion 4 perfiles de entorno:
 
 * `application.properties# application.properties`: Perfil por defecto con la configuración común a los demás perfiles. Indica que perfil será el perfil activo cuando arranque la aplicación.
 * `application-dev.properties`: Perfil con la configuración a usar en modo desarrollo.
+* `test.properties`: Perfil con la configuración a usar para testing.
 * `application-prod.properties`: Perfil con la configuración a usar cunado despleguemos a producción.
 
 ## Configuración común: application.properties
@@ -159,3 +160,38 @@ Función: Propiedad personalizada para definir la clave secreta del sistema de a
 Se utiliza para firmar y verificar los tokens JWT.
 
 Nunca debe estar expuesta en código fuente ni en entornos públicos (usar application-prod.properties con secretos seguros o variables de entorno).
+
+## Configuracion para testing: test.properties
+
+Usaremos un configuración específica para testing. En esta configuración usaremos la base de datos embebida H2. En test es habitual poblar varias veces las bases de datos  y hacer muchas operaciones sobre ella por lo que al utilizar una base de datos ligeraen memoria como H2 acostaremos los tiempos de testing.
+
+path: src\test\resources\test.properties
+```properties
+# logging
+logging.level.com.js_rom.test_app_backend=DEBUG
+#
+spring.datasource.driver-class-name=org.h2.Driver
+spring.datasource.url=jdbc:h2:mem:testdb
+#spring.datasource.username=sa
+#spring.datasource.password=
+```
+
+Cuando hagamos las clases de test tenemos que anotarlas con @TestPropertySource(locations = "classpath:test.properties") para que cargue las propiedades de test. Aunque como veremos mas adelante crearemos una anotacion personaliza que agrupe esta y otras anotaciones para simplificar de esta manera las anotaciones a realizar sobre las clases de test.
+
+## Configuración de producción: application-prod.properties
+
+Este es el perfil de producción que utilizaremos cuando despleguemos a producción en Render.com 
+
+En Render tendremos configuradas las variables de entorno que usará este perfils de producción.
+
+```properties
+server.port=10000
+# PostgreSQL  --------------------------------------------
+spring.jpa.hibernate.ddl-auto=update
+spring.datasource.driverClassName=org.postgresql.Driver
+spring.datasource.url=${DATABASE_URL}
+spring.datasource.username=${DATABASE_USERNAME}
+spring.datasource.password=${DATABASE_PASSWORD}
+#JWT  -----------------------------------------------------
+miw.jwt.secret=secret-${JWT_SECRET}
+```
