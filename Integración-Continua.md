@@ -60,8 +60,8 @@ jobs:
         if: success() # always() failure() success()
         run: >
           mvn -B verify -DskipTests sonar:sonar
-          -Dsonar.projectKey=es.upm.miw:betca-tpv-user
-          -Dsonar.organization=miw-upm-github
+          -Dsonar.projectKey=js-rom_betca-tpv-user
+          -Dsonar.organization=js-rom
           -Dsonar.host.url=https://sonarcloud.io
           -Dsonar.token=$SONAR_TOKEN
         env:
