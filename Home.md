@@ -1,2 +1,4 @@
 * Ecositema software
   * [Dependencias](https://github.com/js-rom/test-app-backend/wiki/dependencias)
+  * [Perfiles de entorno en Spring](https://github.com/js-rom/test-app-backend/wiki/Perfiles-de-entorno-en-Spring)
+  * [Configurando los perfiles de entorno](https://github.com/js-rom/test-app-backend/wiki/Configurando-los-perfiles-de-entorno)
