@@ -26,7 +26,7 @@ Cada vez que se realiza un commit o push, un sistema automatizado (como GitHub A
 
 Para hacer nuestro flujo CI haremos uso de git, Github, Maven, GithubActions y SonarCloud.
 
-Cada vez que hagamos un push a la rama develop saltará el proceso de integración continua en el que Github Actions creará un ambiente Java, ejecutará con Maven los test unitarios y de integración, se analizará la calidad del código y la covertura con SonarCloud. finalmente dejaremos preparado en el readme.md un badge con el estado del proceso.
+Cada vez que hagamos un push a la rama develop saltará el proceso de integración continua en el que Github Actions creará un ambiente Java, ejecutará con Maven los test unitarios y de integración, se analizará la calidad del código y la cobertura con SonarCloud. finalmente dejaremos preparado en el readme.md un badge con el estado del proceso.
 
 ## Configuración de Github Actions
 
