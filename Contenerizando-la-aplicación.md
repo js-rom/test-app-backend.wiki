@@ -203,7 +203,7 @@ services:                               # Define los servicios: son contenedores
     environment:                        # Variables de entorno de Spring para configurar la conexión a la base de datos:
       SPRING_DATASOURCE_URL: jdbc:postgresql://database:5432/tpv
       SPRING_DATASOURCE_USERNAME: postgres
-      SPRING_DATASOURCE_PASSWORD: root
+      SPRING_DATASOURCE_PASSWORD: postgres
       # none: no hace nada con el esquema
       # validate: valida si realizar cambios
       # update: añade las nuevas columnas y tablas, pero no quita lo obsoleto
