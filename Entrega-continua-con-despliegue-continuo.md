@@ -151,4 +151,73 @@ Render:
 
 ### Liberar el código
 
-‼️Ojo: Cambiar el perfil por defecto a `prod`
+Suponemos que estamos trabajando con Git workflow así quye para hacer una liberación vamos a partir de la rama develop.
+
+
+1. Creamos una nueva rama release-1.0 desde develop **solo dos digitos en la rama**
+
+C:\Users\Jesus\Desktop\DEV\contenido\private\IWVG\12_Git.-Remoto-&-Release-en-practica\assets\release-1.0.png
+
+2. Cambiamos la version del pom al numero de version que vamos a liberar 1.0.0-Release y cambiamos el perfil por defecto a prod en application.properties
+
+![release-1 0](https://github.com/user-attachments/assets/724ed9cb-daec-47a0-89cb-9b11d6b46911)
+
+3. Hacemos commit indicando en el mensaje "version 1.0.0-Release"
+
+![release-preparada](https://github.com/user-attachments/assets/119e4f20-8e22-438a-a947-01c5d7d8f2d9)
+
+4. Subimos la release al remoto 
+
+    `git push origin release-1.0`
+
+Cuando tengamos integracion continua, antes de continuar con el despliegue a producción esperaríamos en este punto a que este todo en verde antes de continuar.
+
+5. A continuación borramos la rama main y la creamos en la posicion de la release-1.0
+
+![main-apuntando-release](https://github.com/user-attachments/assets/2e31a20d-60d5-4a29-abd8-057dbb7b8c7f)
+
+6. subimos la rama main
+
+    `git push origin main`
+
+En este caso como se permite avance rapido github no va a protestar con el comando antererior pero cuando necesitemos cambiar main de una rama release a otra rama release lo endremos que forzar
+
+    `git push origin main --force`
+
+![push-main](https://github.com/user-attachments/assets/214bf6ad-b7e0-4d9b-953f-22f7b82c16ac)
+
+En este punto nos esperaríamos a que se haga el despliegue y nos aseguramos de que se ha hecho correctamente. A continuación creariamos la etiqueta.
+
+7. Creamos la etiqueta **3 digistos** en la rama main 
+
+    `git tag -a v1.0.0-Release -m"jsrom"`
+
+![tag](https://github.com/user-attachments/assets/fd80ff68-fda9-484e-8142-86faee5560f7)
+
+8. Subimos la etiqueta al remoto
+
+    `git push origin v1.0.0-Release`
+
+En github podemos ver como nos aparce el tag:
+
+
+![released-en-github](https://github.com/user-attachments/assets/73075e8d-25b0-4831-9a2d-7de39068ea87)
+
+En el tag podemos crear una release a partir de él aportando informacion adicional
+
+![release-creada-en-github-a-partir-del-tag](https://github.com/user-attachments/assets/a572168d-c6bf-4359-8d4b-9b7e54e374af)
+
+9. Volvemos a desarrollo y subimos el numero de version del pom para indicar que a aprtir de este instante estamos trabajando ya en la siguienteversion del projecto
+
+![1 1 0-SNAPSHOT](https://github.com/user-attachments/assets/0e095e45-9aae-4649-a9ee-db1d32b3ac24)
+
+hacemos commit del cambio indicando en el mensaje la nueva version
+
+version 1.1.0-SNAPSHOT
+
+inmediatamente subimos develop a remoto
+
+    `git push origin develop`
+
+![nueva-version-actualizada-en-remoto](https://github.com/user-attachments/assets/b93aff78-3aae-42f9-b9f0-8e6da4ad9b1c)
+
