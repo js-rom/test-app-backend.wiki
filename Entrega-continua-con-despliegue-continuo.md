@@ -156,7 +156,7 @@ Suponemos que estamos trabajando con Git workflow así quye para hacer una liber
 
 1. Creamos una nueva rama release-1.0 desde develop **solo dos digitos en la rama**
 
-C:\Users\Jesus\Desktop\DEV\contenido\private\IWVG\12_Git.-Remoto-&-Release-en-practica\assets\release-1.0.png
+![release-1 0](https://github.com/user-attachments/assets/30673c5f-686a-4e4a-93b4-a7430b312ede)
 
 2. Cambiamos la version del pom al numero de version que vamos a liberar 1.0.0-Release y cambiamos el perfil por defecto a prod en application.properties
 
