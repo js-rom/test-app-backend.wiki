@@ -116,6 +116,15 @@ Para la ejecución del paso 5 anterior necesitamos hacer la siguiente configurac
 
 ### Configuración de Render
 
+#### Creamos un base de datos PostgreSQL
+
+Antes de subir el contendor con nuestro proyecto spring necesitamos crear la base de datos en render pues tendremos que indicar al contenedor de spring donde encontrar la base de datos. aunque supieramos la dirección que tendría la base de datos de antemano primero necesitamos tener corrriendo la base de datos porque JPA lo primero que hace al arrancar Spring es conectar a la base de datos y si no está levantada dará un error y se caerá el servidor.
+
+![image](https://github.com/user-attachments/assets/708c4b21-cd5c-4f89-aad6-eb45ba3a1a62)
+
+
+### Creamos un web service
+
 [Render](https://render.com/)
 
 Render:
@@ -129,9 +138,16 @@ Render:
 2. elegimos la capa gratuita
 3. configuramois el proveedro de git a github
 4. le damos acceso al repositorio
-5. desplegamos, si hemos subido a gitbu previamnte el proyecto con el dockerfile el despliegue debería de ir satisfactoriamente.
-6. En Render, en la Settings del repositorio, se debe mirar el Deploy Hook y copiar el token de acceso.
-7. Crear en el repositorio, en Secrets and variable, en Actions, un new repository secret con el token llamado DEPLOY_HOOK_TOKEN
+5. Configuramos la variables de entorno que irá a buscar el application-prod.properties de Spring
+
+![image](https://github.com/user-attachments/assets/f012a72c-c765-45c4-b669-8b9a7bc25ffd)
+
+![image](https://github.com/user-attachments/assets/f10384cb-562c-41c6-a3ac-25ca381e424d)
+
+
+6. desplegamos, si hemos subido a gitbub previamnte el proyecto con el dockerfile el despliegue debería de ir satisfactoriamente.
+7. En Render, en la Settings del repositorio, se debe mirar el Deploy Hook y copiar el token de acceso.
+8. Crear en el repositorio, en Secrets and variable, en Actions, un new repository secret con el token llamado DEPLOY_HOOK_TOKEN
 
 ### Liberar el código
 
