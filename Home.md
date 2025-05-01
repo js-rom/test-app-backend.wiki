@@ -7,17 +7,19 @@ Esta aplicacion es el Back-end del proyecto final para el ciclo superior de Desa
 - Generar cuestionarios tipo test.
 - Ofrecer a los alumnos acceso online a las pruebas.
 - Corregir automáticamente los cuestionarios realizados.
+- Revisar cuestionarios ya realizados
+
 
 🔐 La aplicación contará con dos perfiles de usuario:
 
-📘 Perfil de Administración:
+**Perfil de Administración:**
 - Gestionar cuestionarios
 - Gestionar cursos
 - Gestionar alumnos
 - Asociar cuestionarios a cursos
 - Asociar alumnos a cursos
 
-🎓 Perfil de Alumno:
+**Perfil de Alumno:**
 - Acceder a sus cursos
 - Realizar los cuestionarios disponibles
 - Consultar sus calificaciones
