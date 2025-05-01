@@ -4,3 +4,6 @@
   * [Configurando los perfiles de entorno](https://github.com/js-rom/test-app-backend/wiki/Configurando-los-perfiles-de-entorno)
   * [Configurando el entorno de pruebas](https://github.com/js-rom/test-app-backend/wiki/Configurando-el-entorno-de-pruebas)
   * [Integración continua](https://github.com/js-rom/test-app-backend/wiki/Integraci%C3%B3n-Continua)
+  * [Contenerizando la aplicación](https://github.com/js-rom/test-app-backend/wiki/Contenerizando-la-aplicaci%C3%B3n)
+
+
