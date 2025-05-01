@@ -1,9 +1,24 @@
-* Ecositema software
-  * [Dependencias](https://github.com/js-rom/test-app-backend/wiki/dependencias)
-  * [Perfiles de entorno en Spring](https://github.com/js-rom/test-app-backend/wiki/Perfiles-de-entorno-en-Spring)
-  * [Configurando los perfiles de entorno](https://github.com/js-rom/test-app-backend/wiki/Configurando-los-perfiles-de-entorno)
-  * [Configurando el entorno de pruebas](https://github.com/js-rom/test-app-backend/wiki/Configurando-el-entorno-de-pruebas)
-  * [Integración continua](https://github.com/js-rom/test-app-backend/wiki/Integraci%C3%B3n-Continua)
-  * [Contenerizando la aplicación](https://github.com/js-rom/test-app-backend/wiki/Contenerizando-la-aplicaci%C3%B3n)
+# TestAppBackend
 
+Esta aplicacion es el Back-end del proyecto final para el ciclo superior de Desarrollo de Aplicaciones Web.
 
+💡 El proyecto consiste en desarrollar una aplicación web para una institución educativa. Esta herramienta permitirá:
+
+- Generar cuestionarios tipo test.
+- Ofrecer a los alumnos acceso online a las pruebas.
+- Corregir automáticamente los cuestionarios realizados.
+
+🔐 La aplicación contará con dos perfiles de usuario:
+
+📘 Perfil de Administración:
+- Gestionar cuestionarios
+- Gestionar cursos
+- Gestionar alumnos
+- Asociar cuestionarios a cursos
+- Asociar alumnos a cursos
+
+🎓 Perfil de Alumno:
+- Acceder a sus cursos
+- Realizar los cuestionarios disponibles
+- Consultar sus calificaciones
+- Revisar cuestionarios ya realizados
