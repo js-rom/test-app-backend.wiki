@@ -14,7 +14,7 @@
 - [Contenerizando la aplicación](https://github.com/js-rom/test-app-backend/wiki/Contenerizando-la-aplicaci%C3%B3n)
 - [Entrega continua / Despliegue continuo](https://github.com/js-rom/test-app-backend/wiki/Entrega-continua-con-despliegue-continuo)
 
-## 🧱 [Arquitectura](https://github.com/js-rom/test-app-frontend/wiki/Arquitectura)
+## 🧱 [Arquitectura](https://github.com/js-rom/test-app-backend/wiki/Arquitectura)
 - [Arquitectura Hexagonal](https://github.com/js-rom/test-app-backend/wiki/Arquitectura-del-proyecto)
 
 ---
