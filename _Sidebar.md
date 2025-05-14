@@ -17,6 +17,9 @@
 ## 🧱 [Arquitectura](https://github.com/js-rom/test-app-backend/wiki/Arquitectura)
 - [Arquitectura Hexagonal](https://github.com/js-rom/test-app-backend/wiki/Arquitectura-del-proyecto)
 
+## 🧱 [Features](https://github.com/js-rom/test-app-backend/wiki/Features)
+- [(Admin) Gestionar cuestionarios](https://github.com/js-rom/test-app-backend/wiki/Gestionar-cuestionarios)
+
 ---
 
 📎 [Volver al repositorio](https://github.com/js-rom/test-app-backend)
